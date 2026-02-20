@@ -1,0 +1,278 @@
+.product-detail-container {
+  padding: 60px 8%;
+  background: #f5f7fb;
+}
+
+.product-detail-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  background: white;
+  border-radius: 24px;
+  padding: 50px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.08);
+}
+
+.product-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-image img {
+  max-width: 100%;
+  border-radius: 20px;
+}
+
+.product-info h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.rating {
+  color: #ffb400;
+  margin-bottom: 20px;
+}
+
+.rating span {
+  color: #777;
+  margin-left: 6px;
+}
+
+.price {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 20px 0;
+  color: rgb(12, 142, 12);
+}
+
+.price .current {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.price .old {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.features {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.features li {
+  margin-bottom: 8px;
+}
+
+.description {
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.btn-add {
+  background: black;
+  color: white;
+  padding: 14px 30px;
+  border-radius: 999px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn-add:hover {
+  background: #00eaff;
+  color: black;
+}
+
+
+/* 🔽 SECCIÓN DETALLADA */
+.product-extra {
+  margin-top: 80px;
+  background: #fff;
+  padding: 48px;
+  border-radius: 24px;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.extra-block {
+  margin-bottom: 40px;
+}
+
+.extra-block h2 {
+  font-size: 22px;
+  margin-bottom: 16px;
+}
+
+.extra-block p {
+  line-height: 1.7;
+  color: #555;
+}
+
+/* TABLA DE ESPECIFICACIONES */
+.specs {
+  list-style: none;
+  padding: 0;
+}
+
+.specs li {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.specs span:first-child {
+  font-weight: 600;
+}
+
+.specs span:last-child {
+  color: #666;
+}
+
+/* RESPONSIVE DESIGN */
+
+/* Tablets - 768px y abajo */
+@media (max-width: 768px) {
+  .product-detail-container {
+    padding: 40px 5%;
+  }
+
+  .product-detail-card {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 30px;
+  }
+
+  .product-info h1 {
+    font-size: 24px;
+  }
+
+  .price .current {
+    font-size: 28px;
+  }
+
+  .product-extra {
+    padding: 30px;
+  }
+
+  .extra-block h2 {
+    font-size: 18px;
+  }
+
+  .specs li {
+    padding: 10px 0;
+  }
+}
+
+/* Móviles - 480px y abajo */
+@media (max-width: 480px) {
+  .product-detail-container {
+    padding: 30px 4%;
+  }
+
+  .product-detail-card {
+    gap: 20px;
+    padding: 20px;
+    border-radius: 16px;
+  }
+
+  .product-info h1 {
+    font-size: 20px;
+    margin-bottom: 8px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+    margin-bottom: 12px;
+  }
+
+  .price {
+    gap: 10px;
+    margin: 15px 0;
+  }
+
+  .price .current {
+    font-size: 24px;
+  }
+
+  .price .old {
+    font-size: 14px;
+  }
+
+  .features {
+    margin: 15px 0;
+  }
+
+  .features li {
+    font-size: 13px;
+    margin-bottom: 6px;
+  }
+
+  .description {
+    font-size: 14px;
+    margin-bottom: 20px;
+    line-height: 1.5;
+  }
+
+  .btn-add {
+    padding: 12px 20px;
+    font-size: 14px;
+  }
+
+  /* SECCIÓN EXTRA */
+  .product-extra {
+    margin-top: 40px;
+    padding: 20px;
+    border-radius: 16px;
+  }
+
+  .extra-block {
+    margin-bottom: 30px;
+  }
+
+  .extra-block h2 {
+    font-size: 16px;
+    margin-bottom: 12px;
+  }
+
+  .extra-block p {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .specs li {
+    padding: 10px 0;
+    font-size: 13px;
+  }
+
+  /* PRODUCTOS RECOMENDADOS */
+  .recommended-section {
+    padding: 20px 4%;
+  }
+
+  .recommended-section h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+
+  .recommended-grid {
+    gap: 12px;
+  }
+}

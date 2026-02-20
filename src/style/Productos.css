@@ -1,0 +1,63 @@
+.product-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+.product-header {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: #222;
+    text-align: center; /* título hacia el centro*/
+    font-family: "Poppins", sans-serif; /* fuente moderna */
+   
+}
+
+.product-header h2 {
+    font-size: 1.8rem;   /* tamaño del título */
+     font-weight: 600; /* peso de la fuente */
+}
+
+.product-header p {
+    font-size: 1rem;     /* tamaño del texto */
+}
+
+
+@media (max-width: 768px) {
+    .product-header h2 {/* Ajustes para pantallas pequeñas */
+        font-size: 1.4rem;
+    }
+
+    .product-header p { /* Ajustes para pantallas pequeñas */
+        font-size: 0.9rem;
+    }
+}
+
+
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 por fila */
+    gap: 1.5rem; /* espacio entre cards */
+    justify-items: center; /* centrado horizontal */
+}
+
+/* RESPONSIVE */
+@media (max-width: 1200px) {
+    .products-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 900px) {
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .products-grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}

@@ -1,0 +1,22 @@
+/* Contenedor del carrusel */
+
+        .carousel-caption {
+        right: 5% !important;
+        left: auto !important;
+        text-align: right;
+        background: rgba(0,0,0,0.4);
+        border-radius: 10px;
+        padding: 20px 30px;
+        max-width: 60%;
+        top: 50%;
+        transform: translateY(-50%);
+        bottom: auto;
+    }
+
+        .carousel-item img {
+        width: 100% !important;
+        max-height: 800px;
+        object-fit: contain;
+        object-position: center;
+        background: #111; /* Fondo oscuro para las franjas */
+    }

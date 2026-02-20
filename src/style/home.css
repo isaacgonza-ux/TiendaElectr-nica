@@ -1,0 +1,114 @@
+.home-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+    gap: 40px;
+}
+
+.home-header {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: #222;
+    text-align: center; /* título hacia el centro*/
+    font-family: "Poppins", sans-serif; /* fuente moderna */
+   
+}
+
+.home-header h2 {
+    font-size: 1.8rem;   /* tamaño del título */
+     font-weight: 600; /* peso de la fuente */
+}
+
+.home-header p {
+    font-size: 1rem;     /* tamaño del texto */
+}
+
+
+@media (max-width: 768px) {
+    .home-header h2 {/* Ajustes para pantallas pequeñas */
+        font-size: 1.4rem;
+    }
+
+    .home-header p { /* Ajustes para pantallas pequeñas */
+        font-size: 0.9rem;
+    }
+}
+
+
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 por fila */
+    gap: 1.5rem; /* espacio entre cards */
+    justify-items: center; /* centrado horizontal */
+}
+
+/* --- CONTENEDOR DE OFERTAS (aplica en pantallas grandes por defecto) --- */
+.offers-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Dos columnas iguales */
+    gap: 20px;                     /* Espacio entre ellas */
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto 40px auto;
+}
+
+.offer-card {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1200px) {
+    .products-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 900px) {
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .products-grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+/* RESPONSIVE PARA OFERTAS */
+@media (max-width: 800px) {
+    .offers-wrapper {
+       grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .offers-wrapper {
+        grid-template-columns: 1fr; 
+        margin-bottom: 2rem;
+    }
+}
+
+
+/*Contenedor proxmios lanzamientos*/
+
+.upcoming-wrapper {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.offers-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+@media (max-width: 900px) {
+    .offers-wrapper {
+        grid-template-columns: 1fr;
+    }
+}

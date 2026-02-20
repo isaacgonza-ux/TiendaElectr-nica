@@ -1,0 +1,86 @@
+/* ===== RESET ===== */
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    background: #1e1e2f;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 20px 15px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.2);
+    z-index: 999;
+}
+
+/* ===== LOGO ===== */
+.sidebar h3 {
+    color: #fff;
+    font-weight: bold;
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+/* ===== MENU ===== */
+.menu {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.menu li {
+    padding: 12px 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1rem;
+    color: #c9c9d9;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.menu li:hover {
+    background: #2c2c42;
+    color: #fff;
+}
+
+/* Activo (si te interesa usarlo luego con React Router) */
+.menu li.active {
+    background: #4a4aff;
+    color: white;
+}
+
+/* ===== FOOTER ===== */
+.sidebar-footer {
+    margin-top: auto;
+    padding-top: 20px;
+}
+
+.sidebar-footer button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 200px;
+    }
+}
+
+@media (max-width: 576px) {
+    .sidebar {
+        position: absolute;
+        left: -240px;
+        transition: 0.3s ease;
+    }
+
+    .sidebar.open {
+        left: 0; /* abrir sidebar en mobile */
+    }
+}

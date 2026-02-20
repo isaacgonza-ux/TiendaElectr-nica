@@ -1,0 +1,103 @@
+.offer-card {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden; /* Corta la imagen para que respete los bordes redondeados */
+    width: 100%;
+    height: 350px; /* Ajusta la altura según necesites */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.offer-image-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.offer-bg-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Hace que la imagen llene todo el espacio sin deformarse */
+    display: block;
+}
+
+/* El Overlay Transparente */
+.offer-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Gradiente oscuro para que el texto resalte */
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.2) 60%, transparent 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; /* Empuja el texto hacia abajo */
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+.offer-badge {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: #ff4d4d;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 50px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.offer-text-content {
+    color: white;
+    text-align: left;
+}
+
+.offer-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin: 0;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.offer-subtitle {
+    font-size: 1rem;
+    margin: 10px 0 20px 0;
+    opacity: 0.9;
+}
+
+.offer-btn {
+    background: #00a8ff;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: fit-content;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.offer-btn:hover {
+    background: #0097e6;
+    transform: scale(1.05);
+}
+
+
+.offer-card:hover .offer-bg-image {
+    transform: scale(1.05); /* Zoom suave a la imagen */
+}
+
+.offer-bg-image {
+    transition: transform 0.5s ease; /* Transición suave */
+}
+
+.offer-card:hover {
+    box-shadow: 0 15px 30px rgba(0,0,0,0.3); /* Sombra más profunda */
+}

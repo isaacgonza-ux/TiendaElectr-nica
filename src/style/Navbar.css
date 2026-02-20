@@ -1,0 +1,313 @@
+/* Navbar Tech Store */
+.navbar-tech {
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    box-shadow: 0 4px 20px rgba(0, 212, 255, 0.3);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 1rem 0;
+    border-bottom: 2px solid #00d4ff;
+}
+
+.navbar-tech-container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+}
+
+/* Logo */
+.navbar-tech-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #00d4ff;
+    font-size: 1.5rem;
+    font-weight: 900;
+    text-decoration: none;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.navbar-tech-logo:hover {
+    color: #ffffff;
+    text-shadow: 0 0 10px #00d4ff;
+}
+
+.logo-icon {
+    font-size: 1.8rem;
+}
+
+/* Search Bar */
+.navbar-search {
+    display: flex;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid #00d4ff;
+    border-radius: 50px;
+    padding: 0.5rem 1rem;
+    flex: 1;
+    max-width: 300px;
+    transition: all 0.3s ease;
+}
+
+.navbar-search:focus-within {
+    background: rgba(0, 212, 255, 0.1);
+    box-shadow: 0 0 15px rgba(0, 212, 255, 0.5);
+}
+
+.navbar-search input {
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    font-size: 0.9rem;
+    outline: none;
+    flex: 1;
+    padding: 0.25rem 0.5rem;
+}
+
+.navbar-search input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.navbar-search button {
+    background: #00d4ff;
+    border: none;
+    color: #0f0c29;
+    cursor: pointer;
+    font-size: 1rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.navbar-search button:hover {
+    background: #ffffff;
+    transform: scale(1.1);
+}
+
+/* Menu */
+.navbar-tech-menu {
+    display: flex;
+    gap: 2.5rem;
+    align-items: center;
+    flex: 1;
+    justify-content: center;
+}
+
+.navbar-tech-link {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 0.5rem 1rem;
+    position: relative;
+    transition: all 0.3s ease;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.navbar-auth-btn {
+    background: linear-gradient(135deg, #00d4ff, #0099ff);
+    color: #000;
+    border-radius: 8px;
+    padding: 0.6rem 1.2rem !important;
+}
+
+.navbar-auth-btn:hover {
+    background: linear-gradient(135deg, #00ffff, #0099ff);
+    box-shadow: 0 5px 15px rgba(0, 212, 255, 0.4);
+}
+
+.navbar-tech-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #00d4ff, #ff006e);
+    transform: translateX(-50%);
+    transition: width 0.3s ease;
+}
+
+.navbar-auth-btn::after {
+    display: none;
+}
+
+.navbar-tech-link:hover {
+    color: #00d4ff;
+    text-shadow: 0 0 10px #00d4ff;
+}
+
+.navbar-auth-btn:hover {
+    color: #000;
+    text-shadow: none;
+}
+
+.navbar-tech-link:hover::after {
+    width: 100%;
+}
+
+/* Cart */
+.navbar-cart {
+    position: relative;
+    cursor: pointer;
+    font-size: 1.3rem;
+    color: #00d4ff;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+}
+
+.navbar-cart:hover {
+    color: #ffffff;
+    transform: scale(1.2);
+}
+
+.cart-icon {
+    animation: float 3s ease-in-out infinite;
+}
+
+.cart-count {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background: #ff006e;
+    color: #ffffff;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7rem;
+    font-weight: bold;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-5px); }
+}
+
+/* Hamburger */
+.navbar-hamburger {
+    display: none;
+    background: none;
+    border: none;
+    color: #00d4ff;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+}
+
+.navbar-hamburger:hover {
+    color: #ffffff;
+    transform: rotate(90deg);
+}
+
+/* Mobile */
+@media screen and (max-width: 768px) {
+    .navbar-tech-container {
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    .navbar-search {
+        order: 3;
+        flex: 1;
+        min-width: 200px;
+        max-width: none;
+    }
+
+    .navbar-search input {
+        font-size: 0.85rem;
+    }
+
+    .navbar-tech-menu {
+        position: fixed;
+        left: -100%;
+        top: 70px;
+        flex-direction: column;
+        background: linear-gradient(180deg, #0f0c29, #302b63);
+        width: 100%;
+        text-align: center;
+        transition: 0.3s;
+        gap: 0;
+        padding: 2rem 0;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+        border-bottom: 2px solid #00d4ff;
+    }
+
+    .navbar-tech-menu.active {
+        left: 0;
+    }
+
+    .navbar-tech-link {
+        display: block;
+        padding: 1rem 0;
+        width: 100%;
+        transition: background-color 0.3s ease;
+    }
+
+    .navbar-tech-link:hover {
+        background-color: rgba(0, 212, 255, 0.2);
+    }
+
+    .navbar-tech-link::after {
+        display: none;
+    }
+
+    .navbar-hamburger {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .navbar-hamburger.active {
+        color: #ff006e;
+    }
+
+    .navbar-tech-logo {
+        font-size: 1.2rem;
+        order: 1;
+    }
+
+    .navbar-cart {
+        order: 2;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .navbar-tech-container {
+        padding: 0 1rem;
+    }
+
+    .navbar-search {
+        min-width: 150px;
+        padding: 0.4rem 0.75rem;
+    }
+
+    .navbar-search input {
+        font-size: 0.75rem;
+    }
+
+    .navbar-tech-logo {
+        font-size: 1rem;
+    }
+
+    .logo-icon {
+        font-size: 1.3rem;
+    }
+}
+
